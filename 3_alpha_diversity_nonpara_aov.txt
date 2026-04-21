@@ -1,0 +1,68 @@
+======================================================
+
+K-S tests of normality of alpha diversity measures
+
+======================================================
+
+
+Observed
+
+
+	Asymptotic one-sample Kolmogorov-Smirnov test
+
+data:  ps2.rich[, div_measure]
+D = 1, p-value < 2.2e-16
+alternative hypothesis: two-sided
+
+
+Shannon
+
+
+	Exact one-sample Kolmogorov-Smirnov test
+
+data:  ps2.rich[, div_measure]
+D = 0.99769, p-value = 2.22e-16
+alternative hypothesis: two-sided
+
+
+InvSimpson
+
+
+	Exact one-sample Kolmogorov-Smirnov test
+
+data:  ps2.rich[, div_measure]
+D = 1, p-value = 2.22e-16
+alternative hypothesis: two-sided
+
+======================================================
+
+Analysis of alpha diversity vs Group and 
+
+======================================================
+
+======================================================
+
+
+
+Analysis of diversity vs Group, overall
+
+======================================================
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Observed by Group
+Kruskal-Wallis chi-squared = 5.4718, df = 2, p-value = 0.06484
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Shannon by Group
+Kruskal-Wallis chi-squared = 2.0322, df = 2, p-value = 0.362
+
+
+	Kruskal-Wallis rank sum test
+
+data:  InvSimpson by Group
+Kruskal-Wallis chi-squared = 2.0086, df = 2, p-value = 0.3663
+

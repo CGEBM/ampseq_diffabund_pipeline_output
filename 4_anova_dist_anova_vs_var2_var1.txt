@@ -1,0 +1,6 @@
+Adonis2 analysis of variance of Group and 
+
+	Df	SumOfSqs	R2	F	Pr(>F)
+Group	 2	 0.821	0.0703	1.47	0.0133
+Residual	39	10.856	0.9297	  NA	    NA
+Total	41	11.677	1.0000	  NA	    NA
